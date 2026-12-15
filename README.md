@@ -2,7 +2,7 @@
 
 **Register vehicles, issue revocable GPS tokens and inspect recent routes without letting delayed updates overwrite newer positions.**
 
-[Run locally](#run-locally) · [Fleet logic](product.py) · [Route simulator](simulate.py) · [Tracking guarantees](#tracking-guarantees)
+[**Interactive walkthrough**](https://mudityaraghav.vercel.app/lab/index.html?project=fleet) · [Run locally](#run-locally) · [Fleet logic](product.py) · [Route simulator](simulate.py) · [Tracking guarantees](#tracking-guarantees)
 
 ## Try it locally
 
