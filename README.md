@@ -1,8 +1,12 @@
-# QQ Kashmir
+# QQ Kashmir · Fleet telemetry
 
-A private fleet workspace with vehicle registration, revocable GPS device tokens, latest-position tracking, and recent route history.
+**Register vehicles, issue revocable GPS tokens and inspect recent routes without letting delayed updates overwrite newer positions.**
 
-[Open the beta](https://qq-kashmir.vercel.app) · [API reference](https://qq-kashmir.vercel.app/docs) · [Engineering lab](https://qq-kashmir.vercel.app/lab) · [Issues](https://github.com/0xMudit/qq-kashmir/issues)
+[Run locally](#run-locally) · [Fleet logic](product.py) · [Route simulator](simulate.py) · [Tracking guarantees](#tracking-guarantees)
+
+## Try it locally
+
+Register a vehicle, send a sample route and rotate the device token. The previous token should stop working while the route history stays visible.
 
 **v0.2.0-beta.1** · FastAPI · PostgreSQL / Supabase · Vercel · MIT
 
